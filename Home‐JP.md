@@ -37,8 +37,6 @@ https://minecraft-hourouki.hatenablog.com/entry/2024/09/05/230455
 
 # ご紹介ムービー
 
-｛後で紹介ムービー作って差し替える｝
-
 [![DEMO](http://img.youtube.com/vi/Rh1F8ytDgik/0.jpg)](https://www.youtube.com/watch?v=Rh1F8ytDgik)
 
 # 追加される要素
