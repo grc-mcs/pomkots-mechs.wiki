@@ -7,7 +7,7 @@ This is a mod for Minecraft Java Edition. It adds various robots (vehicles, enem
 ![2024-10-18_22 17 26](https://github.com/user-attachments/assets/108910fa-1ea4-491e-a674-817d214cba1c)
 
 * Included
-    * Entity types: Robo-kun, Mob-kun, and Boss-kun
+    * Entity types: Vehicles, Mobs, Bosses
     * Items to summon the above entities
 * Not Included
     * Drop tables
