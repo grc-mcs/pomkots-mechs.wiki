@@ -39,7 +39,7 @@ https://minecraft-hourouki.hatenablog.com/entry/2024/09/05/230455
 
 ｛後で紹介ムービー作って差し替える｝
 
-[![DEMO](http://img.youtube.com/vi/7VqF40zfmoY/0.jpg)](https://youtu.be/7VqF40zfmoY)
+[![DEMO](http://img.youtube.com/vi/Rh1F8ytDgik/0.jpg)](https://www.youtube.com/watch?v=Rh1F8ytDgik)
 
 # 追加される要素
 
@@ -77,6 +77,7 @@ https://minecraft-hourouki.hatenablog.com/entry/2024/09/05/230455
 
 * PMB01
     * ひたすらガン攻めしてくるパワー系のボス君です
+    * 難易度ハード、かつモブによる地形破壊が有効の場合のみ、攻撃によって地形を破壊します
 
 ## アイテム
 
@@ -127,7 +128,7 @@ https://minecraft-hourouki.hatenablog.com/entry/2024/09/05/230455
 # 前提MC/Mod
 
 * Minecraft: 1.20.1
-* Fabric: 0.15.10以上
+* Fabric: 0.16.5
 * geckolib-fabric-1.20.1-4.4.9
 * leawind_third_person-v2.1.0-mc1.20.1-fabric
 * modmenu-7.2.2
@@ -246,7 +247,7 @@ Options > Video Settings... > Shader Packs
 
 正式版をリリース後、ある程度状況が安定してきたら、改めてOSSかつMIT or GPL3のライセンスで、アセットを完全公開する予定です。
 
-# 最後に作者からメッセージ
+# 作者からメッセージ
 
 ## To 皆様
 
@@ -266,3 +267,10 @@ Options > Video Settings... > Shader Packs
 ## To 動画配信者の方々
 
 * 色んな遊び方ができるModだと思うので、是非色んな動画の企画に使っていただけたら嬉しいです！
+
+# アセットを使用させて頂いているサイト様
+
+* テクスチャ：Poly Haven
+    * https://polyhaven.com/
+* サウンドエフェクト：効果音ラボ
+    * https://soundeffect-lab.info/
