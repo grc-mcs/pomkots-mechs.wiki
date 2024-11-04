@@ -31,9 +31,7 @@ If you could kindly provide feedback, advice, or bug reports, it would be greatl
 
 # Quick Intro with YouTube movie
 
-{Memo: Create a demo movie later and update the link url}
-
-[![DEMO](http://img.youtube.com/vi/7VqF40zfmoY/0.jpg)](https://youtu.be/7VqF40zfmoY)
+[![DEMO](http://img.youtube.com/vi/Rh1F8ytDgik/0.jpg)](https://www.youtube.com/watch?v=Rh1F8ytDgik)
 
 # Elements to be added
 
@@ -69,7 +67,9 @@ Enemy mobs that start moving in Survival Mode
 
 ![2024-11-02_23 15 45](https://github.com/user-attachments/assets/01e7b468-ec2a-4e8d-a88d-0de6ec3b1f29)
 
-* PMB01: A boss focused on relentless power attacks
+* PMB01
+    * A boss focused on relentless power attacks
+    * Terrain is only destroyed by attacks if the difficulty is set to Hard and mob-driven terrain destruction is enabled.
 
 ## Items
 
@@ -110,7 +110,7 @@ Below is the setup used by the creator during development, which should match th
 # Required Minecraft/Mods
 
 * Minecraft: 1.20.1
-* Fabric: 0.15.10+
+* Fabric: 0.16.5
 * geckolib-fabric-1.20.1-4.4.9
 * leawind_third_person-v2.1.0-mc1.20.1-fabric
 * modmenu-7.2.2
@@ -219,3 +219,10 @@ My hands are full just creating the entities, so I don’t have the bandwidth to
 ## To Content Creators
 
 This mod offers a lot of different ways to play, so I’d be thrilled to see it featured in your videos and creative projects!
+
+# Sites Providing Assets Used in This Mod
+
+* Textures: Poly Haven
+    * https://polyhaven.com/
+* Sound Effects: Sound-Effect Lab
+    * https://soundeffect-lab.info/
