@@ -31,7 +31,7 @@ If you could kindly provide feedback, advice, or bug reports, it would be greatl
 
 # Quick Intro with YouTube movie
 
-[![DEMO](http://img.youtube.com/vi/Rh1F8ytDgik/0.jpg)](https://www.youtube.com/watch?v=Rh1F8ytDgik)
+[![DEMO](http://img.youtube.com/vi/m9ViPblu3qs/0.jpg)](https://youtu.be/m9ViPblu3qs)
 
 # Elements to be added
 
